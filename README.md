@@ -1,0 +1,2 @@
+# okd-insights
+Collects and analyzes anonymous OKD ecosystem data, providing insights into OKD versions, operator adoption, release usage, and other community metrics.
